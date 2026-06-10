@@ -1,0 +1,473 @@
+[gd_scene format=3 uid="uid://b2khkjyj4ub8m"]
+
+[ext_resource type="Script" uid="uid://bg8stwh6kvkpr" path="res://villainsmenu.gd" id="1_5pojt"]
+[ext_resource type="ButtonGroup" uid="uid://f730xrrbyhjn" path="res://Villain.tres" id="1_w1o8p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w1o8p"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5pojt"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 5
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5wtyo"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o15em"]
+bg_color = Color(0.7254902, 0.078431375, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eonv3"]
+bg_color = Color(0.101960786, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wn7b1"]
+bg_color = Color(0.101960786, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nee4c"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4siv6"]
+bg_color = Color(0.101960786, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bmc1u"]
+bg_color = Color(0.101960786, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nvmuy"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b0lkn"]
+bg_color = Color(0.101960786, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="Control" type="Control" unique_id=2079065739]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5pojt")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1109203732]
+custom_minimum_size = Vector2(800, 648)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1774305123]
+custom_minimum_size = Vector2(669, 68)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 708.0
+offset_bottom = 582.0
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 3
+
+[node name="Akash" type="Button" parent="GridContainer" unique_id=1514281147]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("1_w1o8p")
+text = "Akash'Bhuta"
+
+[node name="Ambuscade" type="Button" parent="GridContainer" unique_id=980005250]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Ambuscade"
+
+[node name="Aminia" type="Button" parent="GridContainer" unique_id=650692767]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Miss Information"
+
+[node name="Apex" type="Button" parent="GridContainer" unique_id=957653810]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Apex"
+
+[node name="Apostate" type="Button" parent="GridContainer" unique_id=2083973077]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Apostate"
+
+[node name="BaronBlade" type="Button" parent="GridContainer" unique_id=1441859358]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Baron Blade"
+
+[node name="CitizenDawn" type="Button" parent="GridContainer" unique_id=1037576782]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Citizen Dawn"
+
+[node name="Gloomweaver" type="Button" parent="GridContainer" unique_id=1395738956]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Gloomweaver"
+
+[node name="Voss" type="Button" parent="GridContainer" unique_id=1791437190]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Grand Warlord Voss"
+
+[node name="Grimm" type="Button" parent="GridContainer" unique_id=312501809]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Grimm"
+
+[node name="IronLegacy" type="Button" parent="GridContainer" unique_id=403545512]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Iron Legacy"
+
+[node name="Kismet" type="Button" parent="GridContainer" unique_id=314136388]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Kismet"
+
+[node name="Capitan" type="Button" parent="GridContainer" unique_id=1593711425]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "La Capitan"
+
+[node name="Necrosis" type="Button" parent="GridContainer" unique_id=772336846]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Necrosis"
+
+[node name="Omnitron" type="Button" parent="GridContainer" unique_id=407856024]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Omnitron"
+
+[node name="PlagueRat" type="Button" parent="GridContainer" unique_id=1899179289]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Plague Rat"
+
+[node name="Spite" type="Button" parent="GridContainer" unique_id=1897318988]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Spite"
+
+[node name="Terrorform" type="Button" parent="GridContainer" unique_id=445659454]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "Terrorform"
+
+[node name="Ennead" type="Button" parent="GridContainer" unique_id=707482497]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Ennead"
+
+[node name="Organization" type="Button" parent="GridContainer" unique_id=574104627]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Organization"
+
+[node name="Dreamer" type="Button" parent="GridContainer" unique_id=865999951]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Dreamer"
+
+[node name="FeyCourt" type="Button" parent="GridContainer" unique_id=203723040]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Fey-Court"
+
+[node name="Matriarch" type="Button" parent="GridContainer" unique_id=903765036]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Matriarch"
+
+[node name="Ruler" type="Button" parent="GridContainer" unique_id=1854863867]
+custom_minimum_size = Vector2(230, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_w1o8p")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5pojt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5wtyo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o15em")
+toggle_mode = true
+button_group = ExtResource("1_w1o8p")
+text = "The Ruler Of Æternus"
+
+[node name="Vchoice" type="TextureRect" parent="." unique_id=2123514175]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 0
+offset_left = 780.0
+offset_top = 10.0
+offset_right = 1080.0
+offset_bottom = 210.0
+
+[node name="Vildiff" type="RichTextLabel" parent="." unique_id=2110707948]
+custom_minimum_size = Vector2(200, 68)
+layout_mode = 0
+offset_left = 780.0
+offset_top = 220.0
+offset_right = 980.0
+offset_bottom = 288.0
+focus_mode = 0
+theme_override_font_sizes/normal_font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_eonv3")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=194979904]
+custom_minimum_size = Vector2(100, 68)
+layout_mode = 0
+offset_left = 775.0
+offset_top = 298.0
+offset_right = 875.0
+offset_bottom = 366.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_wn7b1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nee4c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4siv6")
+text = "Confirm"
+
+[node name="Button2" type="Button" parent="." unique_id=781332693]
+custom_minimum_size = Vector2(100, 68)
+layout_mode = 0
+offset_left = 885.0
+offset_top = 298.0
+offset_right = 985.0
+offset_bottom = 366.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_bmc1u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nvmuy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_b0lkn")
+text = "Random"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

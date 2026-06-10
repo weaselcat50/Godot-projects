@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://6aqyem50gsyr"]
+
+[ext_resource type="Script" uid="uid://cnhp21kc5joqx" path="res://settings_menu.gd" id="1_kkyu5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34xro"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg6b0"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nfhda"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yeqrg"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55yvt"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kkyu5"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhgc1"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_12qr1"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0vpqd"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nun6v"]
+bg_color = Color(0.654902, 0.6117647, 0.24313726, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ue6o"]
+bg_color = Color(0.10980392, 0.7254902, 0, 1)
+
+[node name="Control" type="Control" unique_id=667211313]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kkyu5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=345905875]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1406902094]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 234.0
+columns = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="GridContainer" unique_id=1926646577]
+custom_minimum_size = Vector2(240, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/normal_font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_34xro")
+text = "Rook City Renegades"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exp1" type="Button" parent="GridContainer" unique_id=517065713]
+custom_minimum_size = Vector2(160, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_dg6b0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nfhda")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yeqrg")
+toggle_mode = true
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="GridContainer" unique_id=1242043700]
+custom_minimum_size = Vector2(240, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/normal_font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_55yvt")
+text = "Disparation"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exp2" type="Button" parent="GridContainer" unique_id=1780685467]
+custom_minimum_size = Vector2(160, 68)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_kkyu5")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jhgc1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_12qr1")
+toggle_mode = true
+
+[node name="Button" type="Button" parent="." unique_id=857618378]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 347.0
+offset_right = 145.0
+offset_bottom = 415.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_0vpqd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nun6v")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8ue6o")
+text = "Back"
+
+[connection signal="toggled" from="GridContainer/Exp1" to="." method="_on_exp_1_toggled"]
+[connection signal="toggled" from="GridContainer/Exp2" to="." method="_on_exp_2_toggled"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

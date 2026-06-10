@@ -1,0 +1,38 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Sentinels"
+run/main_scene="uid://m3vq2wprlw4m"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://bc3qy6cysdb6e"
+
+[display]
+
+window/size/mode=4
+window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom_font="uid://83oipp0p7ojx"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"

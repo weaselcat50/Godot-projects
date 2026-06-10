@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://drrf8potmwt04"]
+
+[ext_resource type="Script" uid="uid://cqd0yj6a1h0bk" path="res://Main_menu.gd" id="1_gra8p"]
+[ext_resource type="Texture2D" uid="uid://cem626cks1jv5" path="res://20260204_190150.JPG" id="2_pnrq6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wtcfe"]
+bg_color = Color(0.11045291, 0.72540843, 5.7756904e-07, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0e48y"]
+bg_color = Color(0.6540341, 0.61067545, 0.2440705, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wtcfe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mxk1q"]
+bg_color = Color(0.6540341, 0.61067545, 0.2440705, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[node name="Control" type="Control" unique_id=1975301655]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = 4.0
+offset_right = -3.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gra8p")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2083514779]
+layout_mode = 0
+offset_left = 1154.0
+offset_top = -2.0
+offset_right = 1898.4761
+offset_bottom = 1149.1023
+rotation = 1.5707964
+texture = ExtResource("2_pnrq6")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1070229329]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -112.5
+offset_right = 150.0
+offset_bottom = 207.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=318767383]
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0e48y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+text = "Settings "
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=98721671]
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mxk1q")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+text = "Choose Characters "
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=221816344]
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0e48y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+text = "Choose Villain"
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=1223025427]
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0e48y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wtcfe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+text = "Choose Environment"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
